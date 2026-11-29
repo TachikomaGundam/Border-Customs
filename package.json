@@ -48,9 +48,9 @@
   "devDependencies": {
     "@opencode-ai/plugin": "^1.19.4",
     "@secretlint/secretlint-rule-pattern": "13.1.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "esbuild": "0.28.2",
-    "secretlint": "14.0.0",
-    "verdaccio": "6.11.2"
+    "secretlint": "14.1.0",
+    "verdaccio": "6.11.3"
   }
 }
